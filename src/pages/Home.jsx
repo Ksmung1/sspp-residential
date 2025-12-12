@@ -102,37 +102,38 @@ const Home = () => {
       <HeroCarousel slideImages={slideImages}/>
 
       {/* Features Section */}
-      <section className="pt-30 bg-white">
+      <section className="pt-15 md:pt-30 bg-white">
         <div className="w-full mx-auto px-4 sm:px-6 lg:px-20">
           <div className="flex gap-3">
             <span className="h-1 w-10 md:w-32  bg-[#154D88]"></span>
-            <h2 className="text-2xl md:text-3xl -mt-3 md:text-xl font-light text-start mb-16 text-black">
+            <h2 className="text-lg md:text-3xl -mt-3 md:text-xl font-light text-start mb-16 text-black">
               Why Choose <br />
-              <span className="text-[#154D88] text-xl md:text-3xl font-semibold">
+              <span className="text-[#154D88] text-2xl md:text-3xl font-semibold">
                 Siamsinpawlpi Residential School?
               </span>
             </h2>
           </div>
 
-          <div className="grid grid-cols-1 bg-[#154D88] p-3 rounded-md md:grid-cols-2 lg:grid-cols-4 gap-8">
+          <div className="grid grid-cols-1  rounded-md md:grid-cols-2 lg:grid-cols-4 gap-2 md:gap-8">
             {features.map((feature, index) => (
               <Link
                 key={index}
                 to={feature.link}
-                className="group block p-5 rounded-md border border-white/10 hover:bg-white/10 hover:border-white/20 transition-all duration-500"
+                className="group shadow-sm border border-gray-200 block p-3 md:p-5 rounded-md  hover:bg-white/10 hover:border-white/20 transition-all duration-500"
               >
                 <div
-                  className="mb-4 text-gray-200 group-hover:text-pink-300 transition-colors duration-300"
+                  className="mb-4 text-gray-700 group-hover:text-pink-300 transition-colors duration-300"
                 >
-                  {feature.icon}
-                </div>
+                  {/* {feature.icon} */}
+               
                 <h3
-                  className="text-lg font-semibold mb-2 text-gray-100 group-hover:text-white transition-colors"
+                  className="text-lg text-[#154D88] font-semibold mb-2  group-hover:text-white transition-colors"
                 >
                   {feature.title}
                 </h3>
+                </div>
                 <p
-                  className="text-gray-400 text-sm leading-relaxed group-hover:text-gray-300 transition-colors"
+                  className="text-gray-500 text-sm leading-relaxed group-hover:text-gray-300 transition-colors"
                 >
                   {feature.description}
                 </p>
@@ -145,28 +146,28 @@ const Home = () => {
       
       <section className="py-24 bg-gray-50">
         <div className="w-full mx-auto px-4 sm:px-6 lg:px-20">
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-16 text-center">
+          <div className="grid grid-cols-3 md:grid-cols-3 gap-16 text-center">
             <div>
-              <div className="text-5xl md:text-6xl font-light text-black mb-3">
+              <div className="md:text-5xl text-2xl lg:text-6xl font-light text-black mb-3">
                 500+
               </div>
-              <div className="text-gray-500 text-sm uppercase tracking-wide">
+              <div className="text-gray-500 text-[10px] md:text-sm uppercase tracking-wide">
                 Students
               </div>
             </div>
             <div>
-              <div className="text-5xl md:text-6xl font-light text-black mb-3">
-                50+
+            <div className="md:text-5xl text-2xl lg:text-6xl font-light text-black mb-3">
+            50+
               </div>
-              <div className="text-gray-500 text-sm uppercase tracking-wide">
+              <div className="text-gray-500 text-[10px] md:text-sm uppercase tracking-wide">
                 Faculty Members
               </div>
             </div>
             <div>
-              <div className="text-5xl md:text-6xl font-light text-black mb-3">
-                25+
+            <div className="md:text-5xl text-2xl lg:text-6xl font-light text-black mb-3">
+            25+
               </div>
-              <div className="text-gray-500 text-sm uppercase tracking-wide">
+              <div className="text-gray-500 text-[10px] md:text-sm uppercase tracking-wide">
                 Years of Excellence
               </div>
             </div>
@@ -319,7 +320,7 @@ const Home = () => {
           </div>
         </div>
       </section>
-      <section className="py-24 bg-white">
+      {/* <section className="py-24 bg-white">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-20 text-center">
           <h2 className="text-3xl md:text-4xl font-light mb-4 text-black">
             Ready to Join Our Community?
@@ -334,7 +335,7 @@ const Home = () => {
             Contact Us Today
           </Link>
         </div>
-      </section>
+      </section> */}
 
 
     </div>
