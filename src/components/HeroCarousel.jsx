@@ -47,7 +47,7 @@ const HeroCarousel = ({ interval = 5000 }) => {
     <section className="relative h-[270px] md:h-[600px] w-full overflow-hidden">
       {/* Slider track */}
       <div
-        className="flex transition-transform duration-700 ease-in-out"
+        className="flex transition-transform h-full duration-700 ease-in-out"
         style={{
           width: `${slidesCount * 100}%`,
           transform: `translateX(-${current * (100 / slidesCount)}%)`,
@@ -71,7 +71,7 @@ const HeroCarousel = ({ interval = 5000 }) => {
       </div>
 
       {/* Dark overlay */}
-      <div className="absolute inset-0 bg-black/60 pointer-events-none"></div>
+      <div className="absolute h-full inset-0 bg-black/60 pointer-events-none"></div>
       {/* Prev / Next buttons */}
       {slidesCount > 1 && (
         <div className="hidden md:flex">
