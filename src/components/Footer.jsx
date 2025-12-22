@@ -48,7 +48,7 @@ const Footer = () => {
             <ul className="space-y-3">
               <li className="flex items-start space-x-3 text-gray-300 text-sm">
                 <MapPin size={16} className="mt-0.5 flex-shrink-0" />
-                <span>SSPP RESIDENTIAL SCHOOL, Kanaan St, Vengnuam, New Lamka, Churachandpur, Manipur 795128</span>
+                <span> Siamsinpawlpi Residential School, Nghathal, Lamka, Churachandpur, Manipur - 795006</span>
               </li>
               <li className="flex items-center space-x-3 text-gray-300 text-sm">
                 <Phone size={16} className="flex-shrink-0" />

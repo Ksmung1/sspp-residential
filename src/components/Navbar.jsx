@@ -1,7 +1,7 @@
-import { useState } from 'react';
-import { Link, useLocation } from 'react-router-dom';
-import { Menu, X, ChevronDown } from 'lucide-react';
-import logo from '../assets/logo.png';
+import { useState } from "react";
+import { Link, useLocation } from "react-router-dom";
+import { Menu, X, ChevronDown } from "lucide-react";
+import logo from "../assets/logo.jpeg";
 
 const Navbar = () => {
   const [isOpen, setIsOpen] = useState(false);
@@ -9,20 +9,20 @@ const Navbar = () => {
   const location = useLocation();
 
   const navItems = [
-    { path: '/', label: 'Home' },
-    { path: '/about', label: 'About Us' },
-    { path: '/academic', label: 'Academic' },
+    { path: "/", label: "Home" },
+    { path: "/about", label: "About Us" },
+    { path: "/academic", label: "Academic" },
     {
-      path: '/management',
-      label: 'Management'
+      path: "/management",
+      label: "Management",
     },
-    { path: '/performance', label: 'Performance Record' },
+    { path: "/performance", label: "Performance Record" },
     // { path: '/gallery', label: 'Gallery' },
-    { path: '/contact', label: 'Contact Us' },
+    { path: "/contact", label: "Contact Us" },
   ];
 
   const isActive = (path) => {
-    if (path === '/') return location.pathname === '/';
+    if (path === "/") return location.pathname === "/";
     return location.pathname.startsWith(path);
   };
 
@@ -51,14 +51,14 @@ const Navbar = () => {
                     onClick={() => toggleDropdown(item.path)}
                     className={`flex items-center gap-1 text-sm font-normal transition-colors pb-1 ${
                       isActive(item.path)
-                        ? 'text-gray-800 border-b-2 border-gray-800'
-                        : 'text-gray-800 hover:text-gray-800'
+                        ? "text-gray-800 border-b-2 border-gray-800"
+                        : "text-gray-800 hover:text-gray-800"
                     }`}
                   >
                     {item.label}
                     <ChevronDown
                       className={`w-4 h-4 mt-[1px] transition-transform ${
-                        openDropdown === item.path ? 'rotate-180' : ''
+                        openDropdown === item.path ? "rotate-180" : ""
                       }`}
                     />
                   </button>
@@ -70,11 +70,11 @@ const Navbar = () => {
                           <Link
                             key={sub.path}
                             to={sub.path}
-                            onClick={()=>setOpenDropdown(false)}
+                            onClick={() => setOpenDropdown(false)}
                             className={`block px-4 py-2 text-sm hover:bg-gray-50 ${
                               isActive(sub.path)
-                                ? 'text-black font-medium'
-                                : 'text-gray-700'
+                                ? "text-black font-medium"
+                                : "text-gray-700"
                             }`}
                           >
                             {sub.label}
@@ -90,8 +90,8 @@ const Navbar = () => {
                   to={item.path}
                   className={`text-sm font-normal transition-colors ${
                     isActive(item.path)
-                      ? 'text-gray-800 border-b-2 border-gray-800 pb-1'
-                      : 'text-gray-800 hover:text-gray-800'
+                      ? "text-gray-800 border-b-2 border-gray-800 pb-1"
+                      : "text-gray-800 hover:text-gray-800"
                   }`}
                 >
                   {item.label}
@@ -125,7 +125,7 @@ const Navbar = () => {
                     <span>{item.label}</span>
                     <ChevronDown
                       className={`w-4 h-4 transition-transform ${
-                        openDropdown === item.path ? 'rotate-180' : ''
+                        openDropdown === item.path ? "rotate-180" : ""
                       }`}
                     />
                   </button>
@@ -142,8 +142,8 @@ const Navbar = () => {
                           }}
                           className={`block text-sm ${
                             isActive(sub.path)
-                              ? 'text-black font-medium'
-                              : 'text-gray-600 hover:text-black'
+                              ? "text-black font-medium"
+                              : "text-gray-600 hover:text-black"
                           }`}
                         >
                           {sub.label}
@@ -159,8 +159,8 @@ const Navbar = () => {
                   onClick={() => setIsOpen(false)}
                   className={`block text-base font-medium ${
                     isActive(item.path)
-                      ? 'text-black'
-                      : 'text-gray-600 hover:text-black'
+                      ? "text-black"
+                      : "text-gray-600 hover:text-black"
                   }`}
                 >
                   {item.label}

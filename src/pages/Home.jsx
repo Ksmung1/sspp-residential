@@ -157,7 +157,7 @@ const Home = () => {
             </div>
             <div>
             <div className="md:text-5xl text-2xl lg:text-6xl font-light text-black mb-3">
-            50+
+            30+
               </div>
               <div className="text-gray-500 text-[10px] md:text-sm uppercase tracking-wide">
                 Faculty Members

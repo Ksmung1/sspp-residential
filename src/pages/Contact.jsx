@@ -39,8 +39,7 @@ const Contact = () => {
     {
       icon: <MapPin className="w-5 h-5" />,
       title: 'Address',
-      content: 'SSPP RESIDENTIAL SCHOOL, Kanaan St, Vengnuam, New Lamka, Churachandpur, Manipur 795128',
-    },
+      content: ' Siamsinpawlpi Residential School, Nghathal, Lamka, Churachandpur, Manipur - 795006',  },
     {
       icon: <Phone className="w-5 h-5" />,
       title: 'Phone',
