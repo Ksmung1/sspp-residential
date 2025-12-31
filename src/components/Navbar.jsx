@@ -14,7 +14,7 @@ const Navbar = () => {
     { path: "/academic", label: "Academic" },
     {
       path: "/management",
-      label: "Management",
+      label: "News & Events",
     },
     { path: "/performance", label: "Performance Record" },
     // { path: '/gallery', label: 'Gallery' },
@@ -35,9 +35,13 @@ const Navbar = () => {
       <div className="mx-auto px-4 sm:px-6 md:px-3 lg:px-20">
         <div className="flex justify-between items-center h-20">
           {/* Logo */}
-          <Link to="/" className="flex items-center space-x-3">
-            <div className="w-full h-auto rounded flex items-center justify-center">
-              <img src={logo} alt="logo" className="w-full h-12" />
+          <Link to="/" className="flex items-center flex-shrink-0">
+            <div className="h-10 md:h-12 flex items-center justify-center">
+              <img
+                src={logo}
+                alt="logo"
+                className="h-full w-auto max-w-[120px] md:max-w-[150px] object-contain"
+              />
             </div>
           </Link>
 
